@@ -1,4 +1,4 @@
-Welcome to the Stat577Project wiki!  
+Welcome to the Stat 577 Project wiki!  
 This is my first wiki, so please be patient with it's construction!
 ---
 The objective of this wiki is to bring everything together into one cohesive document about our code (and to teach me how to use Github through an actual project). 
